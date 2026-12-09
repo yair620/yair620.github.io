@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One-Page Website for Your Small Business | Launch Price 990–1,490 ILS</title>
+<meta name="description" content="A clean, mobile-friendly one-page website for your small business, written for you and delivered by email within 24 hours of payment and details received. Launch price.">
+<style>
+:root{--bg:#f7f8fc;--ink:#14172b;--mut:#5b6078;--pri:#4f46e5;--pri2:#7c3aed;--ok:#16a34a;--card:#fff;--line:#e5e7f1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-weight:800;font-size:19px;color:var(--pri)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:12px;padding:14px 26px;font-size:17px;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;box-shadow:0 8px 22px rgba(79,70,229,.3)}
+.btn-w{background:#25d366;color:#053b1a;box-shadow:0 8px 22px rgba(37,211,102,.28)}
+.btn-s{padding:9px 18px;font-size:15px}
+.hero{padding:56px 0 44px;background:radial-gradient(900px 400px at 85% -10%,#e0e0ff,transparent),radial-gradient(700px 300px at 0% 10%,#f3e8ff,transparent)}
+.badge{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--pri);font-weight:700;font-size:14px;padding:6px 14px;border-radius:99px;margin-bottom:18px}
+h1{font-size:clamp(30px,6.5vw,52px);line-height:1.2;font-weight:900;margin-bottom:16px}
+h1 span{background:linear-gradient(135deg,var(--pri),var(--pri2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(18px,3.5vw,21px);color:var(--mut);max-width:640px;margin-bottom:26px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.hero small{display:block;margin-top:14px;color:var(--mut);font-size:14px}
+section{padding:54px 0}
+h2{font-size:clamp(26px,5vw,36px);font-weight:900;margin-bottom:10px;line-height:1.25}
+.sub{color:var(--mut);margin-bottom:30px;max-width:640px}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 2px 10px rgba(20,23,43,.04)}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--mut);font-size:16px}
+.ico{font-size:28px;margin-bottom:8px}
+.alt{background:#fff;border-block:1px solid var(--line)}
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.step::before{counter-increment:s;content:counter(s);flex:0 0 40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-weight:800;display:grid;place-items:center}
+.step b{display:block;font-size:18px}
+.step span{color:var(--mut);font-size:16px}
+.price-box{background:linear-gradient(160deg,#1e1b4b,#3730a3);color:#fff;border-radius:24px;padding:32px 24px;text-align:center}
+.price-box .tag{display:inline-block;background:#fbbf24;color:#3b2a00;font-weight:800;border-radius:99px;padding:5px 14px;font-size:14px;margin-bottom:14px}
+.price{font-size:clamp(44px,10vw,68px);font-weight:900;line-height:1}
+.price small{font-size:20px;font-weight:600;opacity:.85}
+.price-box ul{list-style:none;text-align:right;max-width:430px;margin:22px auto;display:grid;gap:8px}
+.price-box li::before{content:"✓";color:#86efac;font-weight:900;margin-left:10px}
+.tiers{display:grid;gap:12px;margin:22px 0}
+.tier{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:16px;text-align:right}
+.tier b{font-size:20px}
+.tier em{display:block;font-style:normal;opacity:.85;font-size:15px}
+.note{font-size:14px;opacity:.8;margin-top:14px}
+.two{display:grid;gap:16px}
+.yes li,.no li{list-style:none;padding:6px 0}
+.yes li::before{content:"✓ ";color:var(--ok);font-weight:900}
+.no li::before{content:"✕ ";color:#dc2626;font-weight:900}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{color:var(--mut);margin-top:10px;font-size:16px}
+.final{text-align:center;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;border-radius:26px;padding:44px 22px}
+.final p{opacity:.92;margin:10px auto 24px;max-width:520px}
+.final .btn-p{background:#fff;color:var(--pri);box-shadow:none}
+footer{padding:30px 0 90px;text-align:center;color:var(--mut);font-size:14px}
+.fab{position:fixed;bottom:16px;left:16px;right:16px;z-index:30;display:flex;justify-content:center}
+.fab .btn{width:100%;max-width:420px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+@media(min-width:760px){.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c2,.two{grid-template-columns:repeat(2,1fr)}.tiers{grid-template-columns:1fr 1fr}.fab{display:none}footer{padding-bottom:30px}}
+
+.btn-pp{background:#ffc439;color:#111;box-shadow:0 8px 22px rgba(255,196,57,.35)}
+.tier .btn{margin-top:12px;display:block;text-align:center;padding:12px 16px;font-size:16px}
+form.order{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;max-width:640px;margin:0 auto;display:grid;gap:14px;box-shadow:0 2px 10px rgba(20,23,43,.04)}
+form.order label{font-weight:700;font-size:16px;display:grid;gap:6px}
+form.order input,form.order select,form.order textarea{font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fbfbfe;width:100%}
+form.order textarea{min-height:130px;resize:vertical}
+form.order .hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.delivery{background:#eef2ff;border:1px solid #c7d2fe;border-radius:14px;padding:14px 16px;font-size:15px;color:#312e81;max-width:640px;margin:18px auto 0}
+.fab .btn{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff}
+</style>
+<style>.yes li,.no li{text-align:left}.price-box ul{text-align:left}.price-box li::before{margin-left:0;margin-right:10px}.tier{text-align:left}form.order label{text-align:left}.delivery{text-align:left}</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="logo">Your Business Site</div><a class="btn btn-p btn-s" href="#order">Order</a></div></header>
+
+<div class="hero"><div class="wrap">
+<span class="badge">Launch price valid through Dec 17, 2026</span>
+<h1>A professional one-page website — <span>without paying thousands</span></h1>
+<p class="lead">One clear, good-looking page that explains what you do and sends inquiries straight to you. Built with AI and reviewed by a human.</p>
+<div class="cta-row"><a class="btn btn-p" href="#order">Order</a><a class="btn btn-p" href="#price">See pricing</a></div>
+<small>One free revision. If you are still not happy, a full refund within 7 days.</small>
+</div></div>
+
+<section><div class="wrap">
+<h2>Why a one-page site?</h2>
+<p class="sub">A customer who finds you on Google or gets a link from a friend wants a quick answer: who you are, what you offer, and how to reach you. One good page does exactly that.</p>
+<div class="grid c3">
+<div class="card"><div class="ico">📱</div><h3>Mobile-friendly</h3><p>Most visitors come from a phone. The page looks and loads well on a small screen.</p></div>
+<div class="card"><div class="ico">💬</div><h3>Contact in one tap</h3><p>Call and email buttons wired to your details, so no customer gets lost on the way.</p></div>
+<div class="card"><div class="ico">✍️</div><h3>Copy that sells</h3><p>Natural, clear writing: benefits, services, FAQ and a clear call to action.</p></div>
+</div></div></section>
+
+<section class="alt"><div class="wrap">
+<h2>What is included</h2>
+<p class="sub">Everything is included in the price, no surprises.</p>
+<div class="grid c2">
+<div class="card"><h3>✓ One designed page</h3><p>Clean design in your business style, with your logo if you have one.</p></div>
+<div class="card"><h3>✓ All the text written for you</h3><p>Headlines, service descriptions, FAQ and calls to action, based on what you tell us.</p></div>
+<div class="card"><h3>✓ Contact buttons and map</h3><p>Call, email and map, as you prefer.</p></div>
+<div class="card"><h3>✓ Contact form</h3><p>Optionally, a form that sends messages to your email.</p></div>
+<div class="card"><h3>✓ Basic search-engine setup</h3><p>Title, description and tags so the page displays nicely in results and when shared.</p></div>
+<div class="card"><h3>✓ Published on free hosting</h3><p>The page goes live at a web address. Connecting your own domain is possible (see the FAQ).</p></div>
+<div class="card"><h3>✓ One round of revisions</h3><p>Want to change something? We fix it until it feels right (one reasonable round is included).</p></div>
+<div class="card"><h3>✓ You own the files</h3><p>You receive the files, with no lock-in.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>How it works</h2>
+<p class="sub">Four simple steps. We do most of the work.</p>
+<div class="steps">
+<div class="step"><div><b>Fill in the order form and pay</b><span>Tell us about your business, services, service area, contact details and a style you like.</span></div></div>
+<div class="step"><div><b>We build it</b><span>We write and build the full page, and you receive a preview link by email.</span></div></div>
+<div class="step"><div><b>Revisions and approval</b><span>You review the page by email and get one free revision.</span></div></div>
+<div class="step"><div><b>Go live</b><span>The page is published, and you get a short guide on sharing it and connecting a domain.</span></div></div>
+</div>
+<p class="sub" style="margin-top:16px">Delivery: within 24 hours of payment and receiving your details.</p>
+</div></section>
+
+<section class="alt" id="price"><div class="wrap">
+<div class="price-box">
+<span class="tag">Launch price valid through Dec 17, 2026</span>
+<div class="price">990–1,490 <small>ILS</small></div>
+<p>One-time payment, depending on page scope</p>
+<div class="tiers">
+<div class="tier"><b>990 ILS — Basic page</b><em>One page, copy, contact buttons, published online</em><a class="btn btn-pp" href="https://paypal.me/Yair62766/990ILS">Pay 990 ILS with PayPal</a></div>
+<div class="tier"><b>1,490 ILS — Full page</b><em>Everything in Basic + gallery/price list, form, domain connection, an extra revision round</em><a class="btn btn-pp" href="https://paypal.me/Yair62766/1490ILS">Pay 1,490 ILS with PayPal</a></div>
+</div>
+<ul>
+<li>Full payment up front via PayPal, no deposit</li>
+<li>Secure PayPal checkout (cards accepted)</li>
+<li>Prices are in Israeli shekels (ILS); PayPal shows the conversion to your currency at checkout</li>
+<li>A receipt for every payment</li>
+</ul>
+<a class="btn btn-p" href="#order">Fill in the order form</a>
+<p class="note">Choose a package, fill in the form and pay. If you are not sure which package fits, say so in the form and we will recommend one by email. A domain name (.com etc.) is bought by you from a registrar at a separate yearly cost. The launch price may change in the future.</p>
+</div>
+</div></section>
+
+<section id="order"><div class="wrap">
+<h2>Order: a short form, then payment</h2>
+<p class="sub">Fill in your details, then use the PayPal button above or on the next page. After paying, send your details in the order form.</p>
+<form class="order" name="landing-order-en" method="POST" action="https://formsubmit.co/p10khubb75e@euploading.com"><input type="hidden" name="_subject" value="New order (EN): landing-order-en"><input type="hidden" name="_next" value="https://yair620.github.io/en/thanks.html"><input type="hidden" name="_captcha" value="false"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>Email (we send the deliverables here)<input name="email" type="email" required autocomplete="email" dir="ltr"></label>
+<label>Package<select name="package" required><option value="Basic page 990 ILS">Basic page – 990 ILS</option><option value="Full page 1490 ILS">Full page – 1,490 ILS</option></select></label>
+<label>Business name and what you do<input name="business" required></label>
+<label>Details: services, service area, styles you like, links to photos/logo (you can also complete this later by email)<textarea name="details" required></textarea></label>
+<input type="hidden" name="src" id="src-field" value="">
+<input type="hidden" name="lang" value="en">
+<button class="btn btn-p" type="submit">Submit and continue to payment</button>
+</form>
+<div class="delivery">📧 <b>Delivery is by email only.</b> A preview link is emailed to you within 24 hours of payment and receiving your details. No phone calls.<br><b>Delivered within 24 hours</b> of payment and receiving your details. Full payment up front via PayPal. Not happy? One free revision, and if you are still not satisfied, a full refund within 7 days. Exempt dealer (Israel).</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Who it is for (and who it is not)</h2><p class="sub">Honestly, to save you time.</p>
+<div class="two">
+<div class="card"><h3>A good fit if…</h3><ul class="yes"><li>You are a small business owner or freelancer: designer, therapist, tradesperson, coach</li><li>You have no website, or yours is old and not mobile-friendly</li><li>You want customers to reach you by phone or email</li></ul></div>
+<div class="card"><h3>Less of a fit if…</h3><ul class="no"><li>You need an online store with checkout and inventory</li><li>You need a large site with dozens of pages</li><li>You expect a guaranteed ranking or number of customers</li></ul></div>
+</div>
+<p class="sub" style="margin-top:16px">Please note: we do not promise business results or a Google ranking. We deliver a clear, professional page; how you use it (publishing, sharing) is up to you.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Want to see what it looks like?</h2>
+<p class="sub">We made three examples for fictional businesses to illustrate the style. They are not real customers. (The examples are in Hebrew.)</p>
+<div class="grid c3">
+<div class="card"><h3>Barber (example)</h3><p><a href="https://yair620.github.io/pages/samples/barber/index.html">View example</a></p></div>
+<div class="card"><h3>Plumber (example)</h3><p><a href="https://yair620.github.io/pages/samples/plumber/index.html">View example</a></p></div>
+<div class="card"><h3>Cosmetician (example)</h3><p><a href="https://yair620.github.io/pages/samples/cosmetician/index.html">View example</a></p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>FAQ</h2><p class="sub">Did not find your answer? Mention it in the order form and we will reply by email.</p>
+<details><summary>Is this a website or a landing page?</summary><p>A one-page site presents your business and leads to action. It is the fastest, most affordable way to look professional online. If you later want a larger site, we can talk about it separately.</p></details>
+<details><summary>How do you use AI?</summary><p>We use AI tools to write and build faster, then go over the result by hand. That is what allows a lower price than agencies. Every page is reviewed by a human before it reaches you.</p></details>
+<details><summary>How long does it take?</summary><p>24 hours from payment and receiving your details. Delays in sending materials on your side extend the time.</p></details>
+<details><summary>What about a domain and hosting?</summary><p>The page is published on free hosting with a temporary address. If you want your own address (for example yourbusiness.com), you buy the domain from a registrar at a separate yearly cost, and we help with the connection. The domain cost is not included in the price.</p></details>
+<details><summary>What if I am not satisfied?</summary><p>One free revision. If you are still not satisfied, a full refund within 7 days.</p></details>
+<details><summary>Do I get a receipt?</summary><p>Yes, a receipt for every payment. Exempt dealer (Israel).</p></details>
+<details><summary>Will the page bring me customers?</summary><p>A good page makes it easier for potential customers to contact you, but we cannot promise a number of inquiries or a Google ranking. Those depend on your field, area, advertising and other factors.</p></details>
+<details><summary>Who owns the files and images?</summary><p>You do. We use only materials you provide, or free-license images that allow commercial use, and we tell you which.</p></details>
+</div></section>
+
+<section><div class="wrap"><div class="final">
+<h2>Ready to start?</h2>
+<p>Fill in a short form and pay with PayPal. The page arrives by email.</p>
+<a class="btn btn-p" href="#order">Order</a>
+</div></div></section>
+
+<footer><div class="wrap">Launch price valid through Dec 17, 2026. No promise of business results. Exempt dealer (Israel).</div></footer>
+<div class="fab"><a class="btn btn-p" href="#order">Order</a></div>
+<script>try{var s=new URLSearchParams(location.search).get("src");if(s)document.getElementById("src-field").value=s.slice(0,80)}catch(e){}</script></body>
+</html>
