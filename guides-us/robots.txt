@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yair620.github.io/guides-us/sitemap.xml
